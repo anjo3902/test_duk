@@ -1,0 +1,47 @@
+# Node modules
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Local env files
+.env
+.env.*
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode settings
+.vscode/
+
+# Test coverage
+coverage/
+
+# Local IDE files
+*.swp
+*.swo
+
+# Render deployment
+render.yaml
+
+# Misc
+*.local
+*.cache
+
+# Ignore production database and secrets
+*.sqlite3
+*.sqlite3-journal
+
+# Ignore package-lock if using yarn
+package-lock.json
+
+# Ignore Python cache if any
+__pycache__/
+*.pyc
