@@ -1,0 +1,18 @@
+/* file removed */
+.chat-floating-icon {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  background: linear-gradient(90deg,#1de9b6,#2979ff);
+  color: #fff;
+  font-size: 2rem;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 24px #0008;
+  cursor: pointer;
+  z-index: 1000;
+}

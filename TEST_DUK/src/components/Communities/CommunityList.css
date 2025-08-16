@@ -1,0 +1,133 @@
+@media (max-width: 800px) {
+  .community-list {
+    max-width: 98vw;
+    padding: 1rem 0.2rem;
+  }
+  .community-list form {
+    flex-direction: column;
+    gap: 0.7rem;
+    padding: 0.7rem 0.5rem;
+  }
+  .community-list form input[type="text"] {
+    width: 100%;
+    margin-right: 0;
+    border-radius: 6px;
+  }
+  .community-list form button {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+  .community-list li {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.2rem 0.7rem;
+  }
+  .community-list .button {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 0.7rem 0;
+    font-size: 1rem;
+  }
+}
+@media (max-width: 500px) {
+  .community-list h2 {
+    font-size: 1.3rem;
+  }
+  .community-list li {
+    padding: 1rem 0.3rem;
+  }
+}
+.community-list {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1.5rem 1rem;
+  background: transparent;
+}
+.community-list h2 {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+.community-list form {
+  display: flex;
+  gap: 0;
+  margin-bottom: 2rem;
+  background: #16202a;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px #0003;
+  padding: 0.5rem;
+}
+.community-list form input[type="text"] {
+  flex: 1;
+  background: #23272f;
+  color: #eaf6fb;
+  border: none;
+  border-radius: 6px 0 0 6px;
+  font-size: 1rem;
+  padding: 0.7rem 1rem;
+  margin-right: 0.5rem;
+}
+.community-list form input[type="text"]:last-child {
+  border-radius: 0 6px 6px 0;
+  margin-right: 0;
+}
+.community-list form button {
+  background: linear-gradient(90deg, #2979ff 0%, #1de9b6 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.7rem 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.community-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.community-list li {
+  margin-bottom: 1.5rem;
+  background: rgba(23, 32, 42, 0.98);
+  border-radius: 12px;
+  padding: 1.5rem 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(41,121,255,0.08);
+  transition: box-shadow 0.2s;
+}
+.community-list li:hover {
+  box-shadow: 0 4px 16px rgba(41,121,255,0.18);
+}
+.community-list h3 {
+  color: #2979ff;
+  margin: 0 0 0.3rem 0;
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+.community-list p {
+  margin: 0;
+  color: #b0b3b8;
+  font-size: 1rem;
+}
+.community-list .button {
+  background: linear-gradient(90deg, #2979ff 0%, #1de9b6 100%);
+  color: #fff;
+  min-width: 100px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(41,121,255,0.10);
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+  padding: 0.7rem 2rem;
+  font-size: 1.1rem;
+}
+.community-list .button:hover {
+  background: linear-gradient(90deg, #1de9b6 0%, #2979ff 100%);
+  color: #0a192f;
+}
